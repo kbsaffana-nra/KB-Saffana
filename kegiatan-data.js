@@ -20,10 +20,10 @@
 
 window.KEGIATAN_DATA = [
   {
-    tanggal: "2026-08-11",
-    judul: "Mewarnai Bersama: Tema Hewan Kesayangan",
-    deskripsi: "Anak-anak belajar mengenal warna sambil mewarnai gambar hewan favorit mereka masing-masing.",
-    emoji: "🎨"
+    tanggal: "2026-12-10",
+    judul: "Field Trip",
+    deskripsi: "Kunjungan Edukasi ke Dinas Pemadam Kebakaran dan Penyelamatan Kota Bandung.",
+    emoji: "🧸"
   },
   {
     tanggal: "2026-08-10",
