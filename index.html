@@ -568,6 +568,7 @@
               <label for="noWa">Nomor WhatsApp</label>
               <input id="noWa" type="tel" placeholder="08xxxxxxxxxx" required>
             </div>
+            <p style="font-size:12.5px; color:var(--ink-soft); margin:4px 0 8px;">Data ini disimpan oleh Kober Saffana dan hanya digunakan untuk proses pendaftaran.</p>
             <button type="submit" class="btn btn-primary">Kirim via WhatsApp</button>
           </form>
         </div>
@@ -726,7 +727,7 @@
   // Registration form -> simpan ke Google Sheets + email admin (jika aktif) + buka WhatsApp
   const WA_NUMBER = "6285199241542"; // format 62xxxxxxxxxxx, tanpa tanda +
   // Tempel URL aplikasi web Google Apps Script di sini (berakhiran /exec). Kosong = hanya WhatsApp.
-  const GOOGLE_SCRIPT_URL = "";
+  const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyafkp3LDZGbhGA_zRRaogx7rciSz9rrrD4je7dYbvTZ59PRbgX0_mKv2SfLkRjpAEv/exec";
   document.getElementById('regForm').addEventListener('submit', function(e){
     e.preventDefault();
     const namaAnak = document.getElementById('namaAnak').value;
