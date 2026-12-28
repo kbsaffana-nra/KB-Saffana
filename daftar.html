@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulir Pendaftaran 2027/2028 | Kober Saffana</title>
+<meta name="description" content="Formulir pendaftaran murid baru Kober Saffana tahun pelajaran 2027/2028. Isi data, unggah berkas, dan unduh formulirnya.">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FFFBF2;--ink:#243449;--soft:#56657B;--utama:#1F746C;--garis:#E4DCCB;--hijau:#1D7A46;--merah:#B3261E}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 'Plus Jakarta Sans',system-ui,sans-serif}
+[hidden]{display:none!important}
+.wrap{max-width:760px;margin:0 auto;padding:20px 18px 60px}
+.kop{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit}
+.kop img{width:58px;height:58px;object-fit:contain}
+.kop b{font:700 20px/1.2 'Baloo 2',sans-serif;display:block}
+.kop span{font-size:14px;color:var(--soft)}
+h1{font:700 clamp(27px,6vw,36px)/1.15 'Baloo 2',sans-serif;margin:26px 0 8px}
+h2{font:700 21px/1.25 'Baloo 2',sans-serif;margin:0 0 14px;color:var(--utama)}
+h3{font-size:16px;margin:20px 0 10px}
+p{margin:0 0 14px}
+.ket{color:var(--soft);font-size:14.5px}
+section{background:#fff;border:1px solid var(--garis);border-radius:20px;padding:22px;margin:18px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.penuh{grid-column:1/-1}
+label,legend{font-weight:600;font-size:14.5px;display:block;margin-bottom:5px;padding:0}
+label i,legend i{color:var(--merah);font-style:normal}
+input[type=text],input[type=tel],input[type=date],textarea{width:100%;min-height:48px;padding:11px 13px;font:inherit;color:inherit;background:var(--paper);border:1.5px solid var(--garis);border-radius:12px}
+textarea{min-height:78px;resize:vertical}
+:focus-visible{outline:3px solid #2F9C93;outline-offset:2px}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+.pilih{display:flex;gap:10px;flex-wrap:wrap}
+.pilih label{flex:1;min-width:130px;display:flex;align-items:center;gap:9px;min-height:48px;margin:0;padding:0 14px;border:1.5px solid var(--garis);border-radius:12px;background:var(--paper);cursor:pointer}
+input[type=radio],input[type=checkbox]{width:20px;height:20px;accent-color:var(--utama);flex-shrink:0}
+.berkas{padding:14px 0;border-top:1px solid var(--garis)}
+.berkas:first-of-type{border-top:0;padding-top:0}
+.berkas input{width:100%;font:inherit;font-size:14px}
+.berkas input::file-selector-button{font:inherit;font-weight:700;min-height:44px;padding:0 16px;margin-right:12px;border:1.5px solid var(--utama);border-radius:12px;background:#fff;color:var(--utama);cursor:pointer}
+.info{font-size:13.5px;color:var(--soft);margin:6px 0 0}
+.info.ok{color:var(--hijau);font-weight:600}
+.info.salah{color:var(--merah);font-weight:600}
+.setuju{display:flex;gap:11px;align-items:flex-start;font-weight:400}
+.tombol{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;padding:12px 20px;border:0;border-radius:16px;background:var(--utama);color:#fff;font:700 17px 'Plus Jakarta Sans',sans-serif;text-align:center;text-decoration:none;cursor:pointer}
+.tombol:disabled{opacity:.6;cursor:wait}
+.tombol.garis{background:#fff;color:var(--utama);border:2px solid var(--utama);margin-top:12px}
+.galat{background:#FCEDEC;border:1.5px solid #E7B1AD;color:var(--merah);border-radius:14px;padding:13px 16px;margin:0 0 14px;font-weight:600}
+.no{font:700 30px 'Baloo 2',sans-serif;color:var(--hijau);margin:2px 0 14px}
+.jebak{position:absolute;left:-9999px}
+@media(max-width:560px){.grid{grid-template-columns:1fr}section{padding:18px 16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="kop" href="index.html"><img src="logo.png" alt=""><div><b>Kober Saffana</b><span>Kembali ke halaman utama</span></div></a>
+
+  <main>
+    <div id="isi">
+      <h1>Formulir pendaftaran 2027/2028</h1>
+      <p>Isi data anak, unggah berkasnya, lalu formulir resmi dalam bentuk PDF bisa langsung diunduh.</p>
+      <p class="ket">Siapkan foto atau PDF: Kartu Keluarga, Akta Kelahiran anak, KTP ayah dan ibu, serta bukti pembayaran. Tanda <i style="color:var(--merah);font-style:normal">*</i> wajib diisi.</p>
+      <p class="ket">Belum tahu cara pembayarannya? <a href="https://wa.me/6285199241542?text=Assalamualaikum%2C%20saya%20ingin%20bertanya%20tentang%20pembayaran%20pendaftaran%20Kober%20Saffana." target="_blank" rel="noopener">Tanyakan lewat WhatsApp</a>.</p>
+
+      <form id="f" novalidate>
+        <section>
+          <h2>Identitas calon murid</h2>
+          <div class="grid">
+            <div class="penuh"><label for="namaLengkap">Nama lengkap <i>*</i></label><input type="text" id="namaLengkap" maxlength="120" required></div>
+            <div><label for="namaPanggilan">Nama panggilan <i>*</i></label><input type="text" id="namaPanggilan" maxlength="60" required></div>
+            <fieldset><legend>Jenis kelamin <i>*</i></legend><div class="pilih">
+              <label><input type="radio" name="jk" value="Laki-laki" required>Laki-laki</label>
+              <label><input type="radio" name="jk" value="Perempuan">Perempuan</label></div></fieldset>
+            <div><label for="tempatLahir">Tempat lahir <i>*</i></label><input type="text" id="tempatLahir" maxlength="60" required></div>
+            <div><label for="tglLahir">Tanggal lahir <i>*</i></label><input type="date" id="tglLahir" required></div>
+            <div class="penuh"><label for="alamat">Alamat <i>*</i></label><textarea id="alamat" maxlength="200" placeholder="Kampung, RT/RW, desa, kecamatan" required></textarea></div>
+            <div><label for="kota">Kota/Kabupaten <i>*</i></label><input type="text" id="kota" maxlength="60" required></div>
+            <div><label for="kodePos">Kode pos</label><input type="text" id="kodePos" inputmode="numeric" maxlength="5"></div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Identitas orang tua / wali</h2>
+          <p class="ket">Isi minimal salah satu orang tua beserta nomor HP yang aktif.</p>
+          <h3>Ayah</h3>
+          <div class="grid">
+            <div class="penuh"><label for="namaAyah">Nama ayah</label><input type="text" id="namaAyah" maxlength="120"></div>
+            <div><label for="hpAyah">Nomor HP aktif</label><input type="tel" id="hpAyah" maxlength="20" placeholder="08xxxxxxxxxx"></div>
+            <div><label for="kerjaAyah">Pekerjaan</label><input type="text" id="kerjaAyah" maxlength="60"></div>
+          </div>
+          <h3>Ibu</h3>
+          <div class="grid">
+            <div class="penuh"><label for="namaIbu">Nama ibu</label><input type="text" id="namaIbu" maxlength="120"></div>
+            <div><label for="hpIbu">Nomor HP aktif</label><input type="tel" id="hpIbu" maxlength="20" placeholder="08xxxxxxxxxx"></div>
+            <div><label for="kerjaIbu">Pekerjaan</label><input type="text" id="kerjaIbu" maxlength="60"></div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Unggah berkas</h2>
+          <p class="ket">JPG, PNG, atau PDF. Pastikan tulisannya terbaca. KTP cukup salah satu jika yang lain tidak ada.</p>
+          <div id="daftarBerkas"></div>
+        </section>
+
+        <section>
+          <label class="setuju"><input type="checkbox" id="setuju" required><span>Data dan berkas ini benar, dan saya setuju disimpan oleh Kober Saffana hanya untuk proses pendaftaran.</span></label>
+        </section>
+
+        <input class="jebak" type="text" id="situs" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="galat" id="galat" role="alert" hidden></div>
+        <button class="tombol" id="kirim" type="submit">Kirim pendaftaran</button>
+        <p class="info" id="proses" role="status"></p>
+      </form>
+    </div>
+
+    <section id="beres" hidden tabindex="-1">
+      <h1 style="margin-top:0">Pendaftaran terkirim</h1>
+      <p style="margin:0">Nomor registrasi</p>
+      <p class="no" id="noReg"></p>
+      <p>Unduh formulirnya sekarang dan simpan. Setelah halaman ini ditutup, formulir hanya bisa diminta ke pihak sekolah.</p>
+      <a class="tombol" id="unduh">Unduh formulir (PDF)</a>
+      <a class="tombol garis" id="wa" target="_blank" rel="noopener">Konfirmasi lewat WhatsApp</a>
+    </section>
+  </main>
+</div>
+
+<script>
+const ALAMAT = 'https://script.google.com/macros/s/AKfycbyafkp3LDZGbhGA_zRRaogx7rciSz9rrrD4je7dYbvTZ59PRbgX0_mKv2SfLkRjpAEv/exec';
+const WA = '6285199241542';
+const BERKAS = [['kk','Kartu Keluarga',1],['akta','Akta Kelahiran anak',1],['ktpAyah','KTP ayah',0],['ktpIbu','KTP ibu',0],['bukti','Bukti pembayaran',1]];
+const ISIAN = ['namaLengkap','namaPanggilan','tempatLahir','tglLahir','alamat','kota','kodePos','namaAyah','hpAyah','kerjaAyah','namaIbu','hpIbu','kerjaIbu'];
+const $ = id => document.getElementById(id);
+const siap = {}, sibuk = {};
+const acak = Array.from(crypto.getRandomValues(new Uint8Array(16)), x => x.toString(16).padStart(2, '0')).join('');
+
+let logo = '';
+fetch('logo.png').then(r => r.blob()).then(keBase64).then(x => { logo = x; }).catch(() => {});
+
+$('tglLahir').max = new Date().toISOString().slice(0, 10);
+
+BERKAS.forEach(([id, nama, wajib]) => {
+  const kotak = document.createElement('div');
+  kotak.className = 'berkas';
+  kotak.innerHTML = `<label for="${id}">${nama}${wajib ? ' <i>*</i>' : ''}</label><input type="file" id="${id}" accept="image/jpeg,image/png,application/pdf"><p class="info" id="i-${id}" role="status"></p>`;
+  $('daftarBerkas').append(kotak);
+  $(id).addEventListener('change', () => { sibuk[id] = pilih(id); });
+});
+
+async function pilih(id) {
+  const berkas = $(id).files[0], info = $('i-' + id);
+  delete siap[id];
+  info.className = 'info';
+  info.textContent = '';
+  if (!berkas) return;
+  info.textContent = 'Menyiapkan berkas...';
+  try {
+    const hasil = berkas.type === 'application/pdf' ? berkas : await kecilkan(berkas);
+    if (hasil.size > 6 * 1024 * 1024) throw new Error('Berkas lebih dari 6 MB. Pilih yang lebih kecil.');
+    const isi = await keBase64(hasil);
+    if ($(id).files[0] !== berkas) return;
+    siap[id] = isi;
+    info.className = 'info ok';
+    info.textContent = 'Siap dikirim: ' + berkas.name;
+  } catch (e) {
+    info.className = 'info salah';
+    info.textContent = e.message || 'Berkas tidak bisa dibaca. Gunakan JPG, PNG, atau PDF.';
+  }
+}
+
+// Foto dari HP diperkecil supaya hemat kuota, tetapi tulisannya tetap terbaca
+async function kecilkan(berkas) {
+  const url = URL.createObjectURL(berkas);
+  try {
+    const g = new Image();
+    g.src = url;
+    await g.decode().catch(() => { throw new Error('Foto tidak bisa dibaca. Gunakan JPG, PNG, atau PDF.'); });
+    const skala = Math.min(1, 2000 / Math.max(g.naturalWidth, g.naturalHeight));
+    const k = document.createElement('canvas');
+    k.width = Math.round(g.naturalWidth * skala);
+    k.height = Math.round(g.naturalHeight * skala);
+    const c = k.getContext('2d');
+    c.fillStyle = '#fff';
+    c.fillRect(0, 0, k.width, k.height);
+    c.drawImage(g, 0, 0, k.width, k.height);
+    return await new Promise((ya, tidak) => k.toBlob(b => b ? ya(b) : tidak(new Error('Foto tidak bisa diproses.')), 'image/jpeg', 0.82));
+  } finally { URL.revokeObjectURL(url); }
+}
+
+function keBase64(b) {
+  return new Promise((ya, tidak) => {
+    const r = new FileReader();
+    r.onload = () => ya(r.result.split(',')[1]);
+    r.onerror = () => tidak(new Error('Berkas tidak bisa dibaca.'));
+    r.readAsDataURL(b);
+  });
+}
+
+function periksa() {
+  for (const el of $('f').querySelectorAll('[required]')) {
+    if (!el.checkValidity()) {
+      const nama = el.id === 'setuju' ? 'Centang persetujuan di bagian bawah.'
+        : el.name === 'jk' ? 'Pilih jenis kelamin.'
+        : 'Isi dengan benar: ' + document.querySelector(`label[for="${el.id}"]`).textContent.replace('*', '').trim() + '.';
+      return [nama, el];
+    }
+  }
+  if (!$('namaAyah').value.trim() && !$('namaIbu').value.trim()) return ['Isi nama ayah atau nama ibu.', $('namaAyah')];
+  const hp = [$('hpAyah'), $('hpIbu')];
+  if (!hp.some(x => x.value.trim())) return ['Isi nomor HP ayah atau ibu.', $('namaIbu').value.trim() ? hp[1] : hp[0]];
+  for (const x of hp) if (x.value.trim() && !/^\+?[\d\s-]{9,20}$/.test(x.value.trim())) return ['Nomor HP belum benar.', x];
+  for (const [id, nama, wajib] of BERKAS) if (wajib && !siap[id]) return ['Unggah ' + nama + '.', $(id)];
+  if (!siap.ktpAyah && !siap.ktpIbu) return ['Unggah KTP ayah atau KTP ibu.', $('ktpAyah')];
+}
+
+function galat(teks) { $('galat').textContent = teks; $('galat').hidden = !teks; }
+
+$('f').addEventListener('submit', async e => {
+  e.preventDefault();
+  galat('');
+  const tombol = $('kirim');
+  tombol.disabled = true;
+  await Promise.all(Object.values(sibuk));
+  const salah = periksa();
+  if (salah) {
+    tombol.disabled = false;
+    galat(salah[0]);
+    salah[1].focus();
+    salah[1].scrollIntoView({ block: 'center' });
+    return;
+  }
+  const data = { jenisKelamin: document.querySelector('[name=jk]:checked').value };
+  ISIAN.forEach(k => data[k] = $(k).value.trim());
+  tombol.textContent = 'Mengirim...';
+  $('proses').textContent = 'Sedang mengunggah berkas. Bisa sampai satu menit, jangan tutup halaman ini.';
+  try {
+    const r = await fetch(ALAMAT, { method: 'POST', body: JSON.stringify({ id: acak, situs: $('situs').value, logo, data, berkas: siap }) });
+    const h = await r.json();
+    if (!h.ok) throw new Error(h.pesan);
+    selesai(h, data.namaLengkap);
+  } catch (err) {
+    galat(err instanceof TypeError || err instanceof SyntaxError ? 'Koneksi terputus sebelum ada jawaban. Isian Anda masih ada, tekan Kirim lagi. Data tidak akan tercatat dua kali.' : err.message);
+    $('galat').scrollIntoView({ block: 'center' });
+  } finally {
+    tombol.disabled = false;
+    tombol.textContent = 'Kirim pendaftaran';
+    $('proses').textContent = '';
+  }
+});
+
+function selesai(h, nama) {
+  const isi = Uint8Array.from(atob(h.pdf), c => c.charCodeAt(0));
+  $('unduh').href = URL.createObjectURL(new Blob([isi], { type: 'application/pdf' }));
+  $('unduh').download = h.nama;
+  $('noReg').textContent = h.no;
+  $('wa').href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(`Assalamualaikum, saya sudah mengisi formulir pendaftaran Kober Saffana.\n\nNo. registrasi: ${h.no}\nNama anak: ${nama}`);
+  $('isi').hidden = true;
+  $('beres').hidden = false;
+  scrollTo(0, 0);
+  $('beres').focus();
+}
+</script>
+</body>
+</html>
