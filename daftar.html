@@ -101,6 +101,7 @@ input[type=radio],input[type=checkbox]{width:20px;height:20px;accent-color:var(-
         <section>
           <h2>Unggah berkas</h2>
           <p class="ket">JPG, PNG, atau PDF. Pastikan tulisannya terbaca. KTP cukup salah satu jika yang lain tidak ada.</p>
+          <p class="ket"><b>Fotokopi berkas yang sama tetap dibawa ke sekolah untuk arsip, masing-masing 1 lembar.</b></p>
           <div id="daftarBerkas"></div>
         </section>
 
@@ -120,6 +121,7 @@ input[type=radio],input[type=checkbox]{width:20px;height:20px;accent-color:var(-
       <p style="margin:0">Nomor registrasi</p>
       <p class="no" id="noReg"></p>
       <p>Unduh formulirnya sekarang dan simpan. Setelah halaman ini ditutup, formulir hanya bisa diminta ke pihak sekolah.</p>
+      <p><b>Bawa ke sekolah untuk arsip:</b> fotokopi Kartu Keluarga, Akta Kelahiran anak, KTP ayah dan ibu, serta bukti pembayaran, masing-masing 1 lembar.</p>
       <a class="tombol" id="unduh">Unduh formulir (PDF)</a>
       <a class="tombol garis" id="wa" target="_blank" rel="noopener">Konfirmasi lewat WhatsApp</a>
     </section>
@@ -135,8 +137,8 @@ const $ = id => document.getElementById(id);
 const siap = {}, sibuk = {};
 const acak = Array.from(crypto.getRandomValues(new Uint8Array(16)), x => x.toString(16).padStart(2, '0')).join('');
 
-let logo = '';
-fetch('logo.png').then(r => r.blob()).then(keBase64).then(x => { logo = x; }).catch(() => {});
+const ambilTemplat = () => fetch('formulir.jpg').then(r => r.ok ? r.blob().then(keBase64) : '').catch(() => '');
+let templat = ambilTemplat();
 
 $('tglLahir').max = new Date().toISOString().slice(0, 10);
 
@@ -235,7 +237,8 @@ $('f').addEventListener('submit', async e => {
   tombol.textContent = 'Mengirim...';
   $('proses').textContent = 'Sedang mengunggah berkas. Bisa sampai satu menit, jangan tutup halaman ini.';
   try {
-    const r = await fetch(ALAMAT, { method: 'POST', body: JSON.stringify({ id: acak, situs: $('situs').value, logo, data, berkas: siap }) });
+    if (!await templat) templat = ambilTemplat();
+    const r = await fetch(ALAMAT, { method: 'POST', body: JSON.stringify({ id: acak, situs: $('situs').value, templat: await templat, data, berkas: siap }) });
     const h = await r.json();
     if (!h.ok) throw new Error(h.pesan);
     selesai(h, data.namaLengkap);
